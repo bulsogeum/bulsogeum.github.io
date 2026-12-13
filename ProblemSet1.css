@@ -1,0 +1,12 @@
+body{
+  text-align:center;
+  font-family: sans-serif;
+  background-color: #fff3b0;
+}
+
+#输出框{
+  width: 200px;
+  padding: 20px;
+  border: 2px solid green;
+  margin: 15px auto;
+}
